@@ -115,10 +115,10 @@ h3 a { text-decoration: none; }
 
 @media (max-width: 45rem) {
   .container { width: calc(100% - 2rem); }
-  .masthead { grid-template-columns: 1fr auto; gap: .45rem 1rem; padding-block: .7rem; }
-  .masthead nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; }
+  .masthead { grid-template-columns: minmax(0, 1fr) auto; gap: .45rem .5rem; padding-block: .7rem; }
+  .masthead nav { grid-column: 1 / -1; grid-row: 2; flex-wrap: wrap; justify-content: space-between; gap: .2rem .45rem; }
   .masthead nav a { padding-block: .34rem; }
-  .contact-nav { grid-column: 2; grid-row: 1; }
+  .contact-nav { grid-column: 2; grid-row: 1; padding-inline: .6rem; }
   .hero { grid-template-columns: 1fr; gap: 1.7rem; padding-top: 2.55rem; }
   h1 { font-size: clamp(3.85rem, 12vw, 5.5rem); }
   h1 br { display: none; }
